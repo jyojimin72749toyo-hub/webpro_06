@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>アクション映画の新規登録</title>
+</head>
+<body>
+  <h2>アクション映画の新規登録</h2>
+  <form action="/action" method="POST">
+    <label for="title">題名</label>
+    <input type="text" name="title" id="title" required><br>
+    <label for="cast">メインキャスト</label>
+    <input type="text" name="cast" id="cast" required><br>
+    <label for="year">公開年</label>
+    <input type="text" name="year" id="year" required><br>
+    <label for="scene">好きなシーン</label>
+    <input type="text" name="scene" id="scene" required><br>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/action">一覧に戻る</a>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>アクション映画</title>
+</head>
+<body>
+  <h2>アクション映画の一覧</h2>
+  <table>
+    <tr><th>題名</th><th>メインキャスト</th></tr>
+    <% let number = 0 %>
+    <% for( let row of data ) { %>
+      <tr><td><a href="/action/<%= number %>"><%= row.title %></a></td>
+      <td><%= row.cast %></td></tr>
+      <% number += 1 %>
+    <% } %>
+  </table>
+  <a href="/action/create">追加</a>
+  <a href="/">トップページに戻る</a>
+</body>
+</html>

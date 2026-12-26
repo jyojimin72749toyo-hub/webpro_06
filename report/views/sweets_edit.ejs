@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/sweets/update/<%= id %>" method="POST">
+    <label for="name">店名</label>
+    <input type="text" name="name" id="name" value="<%= data.name %>" required><br>
+    <label for="place">場所</label>
+    <input type="text" name="place" id="place" value="<%= data.place %>" required><br>
+    <label for="comment">一言</label>
+    <input type="text" name="comment" id="comment" value="<%= data.comment %>" required><br>
+    <input type="submit" value="更新">
+  </form>
+  <a href="/sweets">一覧に戻る</a>
+</body>
+</html>

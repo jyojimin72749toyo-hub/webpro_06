@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title><%= data.title %></title>
+</head>
+<body>
+  <h2><%= data.title %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>題名</td><td><%= data.title %></td></tr>
+    <tr><td>メインキャスト</td><td><%= data.cast %></td></tr>
+    <tr><td>公開年</td><td><%= data.year %></td></tr>
+    <tr><td>好きなシーン</td><td><%= data.scene %></td></tr>
+  </table>
+  <a href="/action/edit/<%= id %>">編集</a>
+  <a href="/action/delete/<%= id %>">削除</a>
+  <a href="/action">一覧に戻る</a>
+</body>
+</html>
